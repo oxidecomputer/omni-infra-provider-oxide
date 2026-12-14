@@ -6,7 +6,7 @@ require (
 	github.com/ardanlabs/conf/v3 v3.13.0
 	github.com/cosi-project/runtime v1.17.1
 	github.com/oxidecomputer/oxide.go v0.12.0
-	github.com/siderolabs/omni/client v1.14.1
+	github.com/siderolabs/omni/client v1.14.2
 	github.com/siderolabs/talos/pkg/machinery v1.15.0-beta.1
 	github.com/ulikunitz/xz v0.5.18
 	go.uber.org/zap v1.28.0
@@ -80,13 +80,13 @@ require (
 	github.com/sasha-s/go-deadlock v0.3.9 // indirect
 	github.com/siderolabs/crypto v0.6.6 // indirect
 	github.com/siderolabs/gen v0.8.8 // indirect
-	github.com/siderolabs/go-api-signature v0.4.0 // indirect
+	github.com/siderolabs/go-api-signature v0.4.1 // indirect
 	github.com/siderolabs/go-pointer v1.0.1 // indirect
 	github.com/siderolabs/image-factory v1.8.0 // indirect
 	github.com/siderolabs/net v0.4.0 // indirect
 	github.com/siderolabs/proto-codec v0.1.4 // indirect
 	github.com/siderolabs/protoenc v0.2.4 // indirect
-	github.com/siderolabs/siderolink v0.3.18 // indirect
+	github.com/siderolabs/siderolink v0.3.19 // indirect
 	github.com/spf13/pflag v1.1.0 // indirect
 	github.com/x448/float16 v0.8.4 // indirect
 	github.com/xlab/treeprint v1.2.0 // indirect
