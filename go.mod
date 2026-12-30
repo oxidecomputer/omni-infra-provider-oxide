@@ -6,8 +6,8 @@ require (
 	github.com/ardanlabs/conf/v3 v3.13.0
 	github.com/cosi-project/runtime v1.17.1
 	github.com/oxidecomputer/oxide.go v0.12.0
-	github.com/siderolabs/omni/client v1.15.1
-	github.com/siderolabs/talos/pkg/machinery v1.15.0-rc.0
+	github.com/siderolabs/omni/client v1.15.2
+	github.com/siderolabs/talos/pkg/machinery v1.16.0-alpha.0
 	github.com/ulikunitz/xz v0.5.18
 	go.uber.org/zap v1.28.0
 	golang.org/x/sync v0.25.0
